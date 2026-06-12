@@ -1,1 +1,1 @@
-# daily-practise
+# daily-practice
